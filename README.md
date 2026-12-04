@@ -14,6 +14,12 @@ On your phone, open the guide and tap **Add the Norulab source**. Confirm in the
 
 **Ubuntu Touch 20.04 with RockWork 1.17.** Download the PBW to the phone. Open **Developer Tools → Install app or watchface from file** and choose the downloaded file. RockWork’s reader selects the application and resources for Pebble Classic and Steel, Time and Time Steel, Time Round and Pebble 2. Physical transfer with either companion still needs testing. [Download the PBW](https://github.com/Norulab/pebble-papier/releases/download/v1.0.0/papier.pbw) · [RockWork in OpenStore](https://open-store.io/app/rockwork.mzanetti/) · [Norulab installation guide](https://norulab.com/en/watch-faces/#papier-linux-mobile)
 
+## Try Papier in your browser
+
+Download the emulator edition below. Open the PebbleOS emulator, choose your watch under **Board**, wait for the watch to connect, then select **Upload .pbw** and open the downloaded file. The emulator edition includes the seven watch models listed above and their native layouts. It uses the SDK bundled with the web emulator. Both the font and code licences are included in the download. [Download the emulator edition](https://github.com/Norulab/pebble-papier/releases/download/v1.0.0/papier-emulateur.pbw) · [Open the PebbleOS emulator](https://ericmigi.github.io/pebble-qemu-wasm/?board=emery)
+
+To build it yourself, paste `https://github.com/Norulab/pebble-papier` into **Build & run** in the emulator. On a paired watch, install the regular edition from the [Pebble Appstore](https://apps.repebble.com/88b952f496c0410ea3f84a84).
+
 ## Try in CloudPebble
 
 Open the watch face in CloudPebble and sign in to choose an emulator. To edit or build your own copy, import the source into a CloudPebble project. [Try the Appstore release](https://cloudpebble.repebble.com/ide/run/88b952f496c0410ea3f84a84) · [Import the source](https://cloudpebble.repebble.com/ide/import/github/Norulab/pebble-papier) · [CloudPebble guide](https://developer.repebble.com/sdk/cloud/)
