@@ -4,6 +4,12 @@ Papier is a digital watchface by Norulab. It shows the time in the watch’s 12-
 
 Version 1.0.0 targets Pebble Classic, Time, Time Round, 2, Time 2, 2 Duo and Round 2. All seven targets were tested in their emulators.
 
+## Install from a Linux phone
+
+**Sailfish OS with Rockpool 2.3.0.** Select **Core Devices** under **Settings → Appstore**. Open **Watchfaces → Add New**, search for **Norulab**, and select **Papier by Norulab**. Tap **Install** with one Pebble paired and connected. The released Rockpool catalogue client finds this version for all seven Pebble platforms. [Rockpool release](https://github.com/abranson/rockpool/releases/tag/2.3.0-1)
+
+**Ubuntu Touch 20.04 with RockWork 1.17.** Download the PBW to the phone. Open **Developer Tools → Install app or watchface from file** and choose the downloaded file. RockWork’s reader selects the application and resources for Pebble Classic and Steel, Time and Time Steel, Time Round and Pebble 2. Physical transfer with either companion still needs testing. [Download the PBW](https://github.com/Norulab/pebble-papier/releases/download/v1.0.0/papier.pbw) · [RockWork in OpenStore](https://open-store.io/app/rockwork.mzanetti/) · [Norulab installation guide](https://norulab.com/en/watch-faces/#papier-linux-mobile)
+
 ## Try in CloudPebble
 
 Open the watch face in CloudPebble and sign in to choose an emulator. To edit or build your own copy, import the source into a CloudPebble project. [Try the Appstore release](https://cloudpebble.repebble.com/ide/run/88b952f496c0410ea3f84a84) · [Import the source](https://cloudpebble.repebble.com/ide/import/github/Norulab/pebble-papier) · [CloudPebble guide](https://developer.repebble.com/sdk/cloud/)
