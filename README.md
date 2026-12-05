@@ -35,3 +35,7 @@ Install Pebble SDK 4.44 and the Pebble command-line tool 5.3.0. From this direct
 ## Licences
 
 Norulab’s watchface code is available under the [MIT License](LICENSE). The bitmap digits and colon in [headline.h](src/c/headline.h) come from the DejaVu typeface. Their original [Bitstream Vera licence and notices](licence-chiffres.txt) accompany the glyphs. The build uses the default Pebble SDK project rules in `wscript`.
+
+<a href="https://norulab.com/"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" alt="Norulab" width="56" height="56"></a>
+
+[Papier for Garmin](https://norulab.com/garmin-watch-faces/papier/)
