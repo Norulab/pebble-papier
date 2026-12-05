@@ -1,0 +1,168 @@
+{
+  "fileType": "pebble-face-studio-project",
+  "version": 1,
+  "timestamp": 1796425200000,
+  "meta": {
+    "name": "Papier Atelier",
+    "uuid": "e96cd26d-f27d-565b-9ef8-3d64ad0f530e",
+    "dimensions": {
+      "width": 144,
+      "height": 168
+    },
+    "targetPlatforms": [
+      "aplite",
+      "basalt",
+      "chalk",
+      "diorite",
+      "emery",
+      "flint",
+      "gabbro"
+    ],
+    "backgroundColor": "#ffffaa"
+  },
+  "resources": {
+    "fonts": []
+  },
+  "licenses": {
+    "project": "MIT License\n\nCopyright (c) 2026 Norulab\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+    "digits": "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.\nDejaVu changes are in public domain\n\n\nFonts are (c) Bitstream (see below). DejaVu changes are in public domain.\n\nBitstream Vera Fonts Copyright\n------------------------------\n\nCopyright (c) 2003 by Bitstream, Inc. All Rights Reserved. Bitstream Vera is a trademark of Bitstream, Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of the fonts accompanying this license (\"Fonts\") and associated documentation files (the \"Font Software\"), to reproduce and distribute the Font Software, including without limitation the rights to use, copy, merge, publish, distribute, and/or sell copies of the Font Software, and to permit persons to whom the Font Software is furnished to do so, subject to the following conditions:\n\nThe above copyright and trademark notices and this permission notice shall be included in all copies of one or more of the Font Software typefaces.\n\nThe Font Software may be modified, altered, or added to, and in particular the designs of glyphs or characters in the Fonts may be modified and additional glyphs or  or characters may be added to the Fonts, only if the fonts are renamed to names not containing either the words \"Bitstream\" or the word \"Vera\".\n\nThis License becomes null and void to the extent applicable to Fonts or Font Software that has been modified and is distributed under the \"Bitstream Vera\" names.\n\nThe Font Software may be sold as part of a larger software package but no copy of one or more of the Font Software typefaces may be sold by itself.\n\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL BITSTREAM OR THE GNOME FOUNDATION BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.\n\nExcept as contained in this notice, the names of Gnome, the Gnome Foundation, and Bitstream Inc., shall not be used in advertising or otherwise to promote the sale, use or other dealings in this Font Software without prior written authorization from the Gnome Foundation or Bitstream Inc., respectively. For further information, contact: fonts at gnome dot org.\n"
+  },
+  "scene": [
+    {
+      "id": "title",
+      "name": "Papier",
+      "type": "text",
+      "x": 26,
+      "y": 38,
+      "width": 91,
+      "height": 22,
+      "rotation": 0,
+      "locked": false,
+      "stroke": "#000055",
+      "strokeWidth": 0,
+      "text": "P A P I E R",
+      "fill": "#000055",
+      "fontSize": 14,
+      "fontFamily": "BoldPixels",
+      "bold": true
+    },
+    {
+      "id": "time",
+      "name": "Hours and minutes",
+      "type": "image-time",
+      "x": 8,
+      "y": 67,
+      "width": 128,
+      "height": 33,
+      "rotation": 0,
+      "locked": false,
+      "stroke": "#000055",
+      "strokeWidth": 0,
+      "mode": "time",
+      "timeFormat": "24h",
+      "dateFormat": "DD",
+      "weekFormat": "letters",
+      "glyphs": [
+        {
+          "key": "0",
+          "fileName": "papier-0.png",
+          "dataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABsAAAAhCAIAAACnV0fJAAAAqUlEQVR42uWWUQ6AIAxDWeMVvaQcEv8IAVcGzBDjPkn6aDdQJKUr6CUS28WUTiIBYT3itG1yHV1N6Sivi0TNKew4jW5NrfWrC8VQj5Ymw2XEAUYNdgvriMrHJJH0BL6RfVKbiMZBb/W4n1hO9T+py7Px3dQrN/JNjys3z8EjaQt8j05NdAmOiVzcBCa+jHwzjCrJi0MlkldDFxdCEO21x6OZ/oWtRpPxXt8p7k5AxxfAeQAAAABJRU5ErkJggg=="
+        },
+        {
+          "key": "1",
+          "fileName": "papier-1.png",
+          "dataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABsAAAAhCAIAAACnV0fJAAAAX0lEQVR42mP8/38VAyHAyLgawvj/P5SgYhYizSIeMFHXOJxuJM8snG5ENo6YgCNgIoXG4fQ1eWZhN5ESswjH9aiJoyaOmjhq4qiJoyaOBBNZSGqioElhrYrp4kYKGwEAdkIYo00IdUAAAAAASUVORK5CYII="
+        },
+        {
+          "key": "2",
+          "fileName": "papier-2.png",
+          "dataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABsAAAAhCAIAAACnV0fJAAAApklEQVR42t3VSxKAIAgAUGG8YpfMQ9KijZHydaYPS6sXkAkQ7WUUAG24TrQVMaoRYjcIbhU49lh/FaDNUDRy50q/OKsGY80SUPRy6suw5OKeZlaUvrWxd2qsz/F94r1Xv6y634DD7fF0jmqCPtHCBauW/y70Jrjm7FFHhU80ts8qejlFDHCSGOOmopEDaKapEM5uLCY5Lua5y+RiHXHt6q+d4evn9QFNPlGhNJj4jQAAAABJRU5ErkJggg=="
+        },
+        {
+          "key": "3",
+          "fileName": "papier-3.png",
+          "dataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABsAAAAhCAIAAACnV0fJAAAAs0lEQVR42s2VQQ7AIAgEhfjFfrI+kt6aVmVRMEbPMC4IK4ncqXeISlKOyJX0k8dBVYzGzRhXpX0DiEoXyqC0NgFcYBN9TVSJZhqQOa3RvI8jAu23DrL8Va8n4i2IamwbxRGBczvjw3WcYrBlYCrWTzhp/miK1bijRA294K1NQ9viFMEV4lWrcphT7CbmtsFB3z2mamC6PGvR5iSxw/edv0I3jaiYTvHznql6hzz8DcJoPF4PemFdkXZKK2cAAAAASUVORK5CYII="
+        },
+        {
+          "key": "4",
+          "fileName": "papier-4.png",
+          "dataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABsAAAAhCAIAAACnV0fJAAAAhklEQVR42u2VSw6AIAwFKfGKXhIP+dyZmqD2rwu7I5DJlEcKAaPJimjjS2CdHusturpN0EuU417qWiWocLxKVk3UCj4QD5xcsDYZm2Cho1lwTvTgSrp2CuY7+gVPxBBcZtdRgimOBAzDyLoZoD2kU16L/Po+/1//RFHWht+Vb/Hcyx0Nj38H50Q2RKH97MsAAAAASUVORK5CYII="
+        },
+        {
+          "key": "5",
+          "fileName": "papier-5.png",
+          "dataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABsAAAAhCAIAAACnV0fJAAAAmElEQVR42u1WSQ7AIAgEwxf9ZH0kPfRiKFIRuyTVm6KTQZgJyLzB1EVij1hc75mzOEkwe81HpM5c3uS4EP+DSK2AIUe7W5MX7ogaF8jlAjUQYlHJJldqzLk+V5lSUNFnpiO1HqmMl+YnO9xIfDnFDYi2YDuF/0jWwbEixUUS9UcRcsw9apUu4QAAxbTX/4ktIer+aOPabrYD1Ac+UZ+knusAAAAASUVORK5CYII="
+        },
+        {
+          "key": "6",
+          "fileName": "papier-6.png",
+          "dataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABsAAAAhCAIAAACnV0fJAAAAtElEQVR42tWWSQ7AIAhFC/GKvWR7SLvohih+EGliXTo8BvkEqvU64CK6R0e1nv1mibHkhYZbPLjmDbbEs7h3R413SMQ4czE4C+AUovkbpr2y4qB6h2MOBvO4H3GxaFwqBJkFJktM1KqiEdEpaqK7h/JsxZldI6JC/G/B6pHQxk3ObRMba0YG/i9d5xNXukO+j9Kbj/MIlODvTJwbskL0uIm7PU91Add4NZr2zJfBCUDl4sp9AGXnYj53kSt1AAAAAElFTkSuQmCC"
+        },
+        {
+          "key": "7",
+          "fileName": "papier-7.png",
+          "dataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABsAAAAhCAIAAACnV0fJAAAAhUlEQVR42s2WQQ6AMAgEgfBFP6mPxFtjjFKKG4FTeyjZYWkpm+0EDb1umI9cFrNtrIXQgc+oPoITbyUCaLwpaFNHpys0UUH/SA/qgfzI1EDj9KYKqg3bUPueNNAYfD0F6Ek1dcSTUo1LE02AntRRxz0p0pj4ZQjQkwrqVU9+/Pd8Gd9EdAJaqC3r4nhXaQAAAABJRU5ErkJggg=="
+        },
+        {
+          "key": "8",
+          "fileName": "papier-8.png",
+          "dataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABsAAAAhCAIAAACnV0fJAAAAwUlEQVR42s1VWw7EIAgE4hX3ku0h7ccmG0NleGxtyyfKyPAYufeNDGPep/7eP2RbS2GNpxZuc+FU5O+UeZ+CSgpOeaZUBLCzeGFQiZcvaJJNsI4YN8XsAsTrc1T1WZyjO2urWI+PnUdCsiuB4YiIp9oToWwNrFi38YSD05CafeNHJxA0zdrVnlxnInA57akphbnXqZEG792lFGVxfKuaPYT4zxcmtW6AJxf/CkENxzVxFPcc7O5+XXGt0jdwFeCCNh6vqHM6ZOsVmQAAAABJRU5ErkJggg=="
+        },
+        {
+          "key": "9",
+          "fileName": "papier-9.png",
+          "dataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABsAAAAhCAIAAACnV0fJAAAAw0lEQVR42t1WSw6FIAyECVf0knrIujAxpPZDC5qXNytjZWjLdLAS7UVBrYf4nmgrOqBxaXTGTheau6DP6A5dD2KyMOiINrbGrldgZHRuE8XyUeKwSTHY73EgoY8MYwisuCSjUQTKavwMoyGMr3Kc0SaWaLDPAEua2GeDkAvMnrVI6u7UxPyZs4ozo4XCTvG0Yf9WmDz6P55roz/vO0VU2M8DFG5Xl9T+AAs7mHSzO6QJFuOl9b9Xhv5bol+BKWQ2kRvNEwJWW6/EZjQ3AAAAAElFTkSuQmCC"
+        }
+      ],
+      "charSpacing": 2,
+      "groupSpacing": 16
+    },
+    {
+      "id": "colon",
+      "name": "Colon",
+      "type": "bitmap",
+      "x": 66,
+      "y": 67,
+      "width": 12,
+      "height": 33,
+      "rotation": 0,
+      "locked": false,
+      "stroke": "#000055",
+      "strokeWidth": 0,
+      "fileName": "papier-colon.png",
+      "dataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAwAAAAhCAIAAABiJd1YAAAASElEQVR42mP8/38VAyHAxEAEGFU0dBWxIHMYGVfD2f//hxI2CVkDHRyO7CYWXBKjEYxXESPjauRYw6IILo2mjg6pAGeiwxXBAEbME0imEs62AAAAAElFTkSuQmCC"
+    },
+    {
+      "id": "rule",
+      "name": "Rule",
+      "type": "rect",
+      "x": 33,
+      "y": 106,
+      "width": 77,
+      "height": 2,
+      "rotation": 0,
+      "locked": false,
+      "stroke": "#aa0000",
+      "strokeWidth": 0,
+      "fill": "#aa0000"
+    },
+    {
+      "id": "date",
+      "name": "Weekday and date",
+      "type": "time",
+      "x": 33,
+      "y": 109,
+      "width": 77,
+      "height": 26,
+      "rotation": 0,
+      "locked": false,
+      "stroke": "#000055",
+      "strokeWidth": 0,
+      "text": "date",
+      "format": "ddd, MMM D",
+      "fill": "#000055",
+      "fontSize": 18,
+      "fontFamily": "MedodicaRegular"
+    }
+  ]
+}

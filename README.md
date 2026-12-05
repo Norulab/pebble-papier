@@ -20,6 +20,10 @@ Download the emulator edition below. Open the PebbleOS emulator, choose your wat
 
 To build it yourself, paste `https://github.com/Norulab/pebble-papier` into **Build & run** in the emulator. On a paired watch, install the regular edition from the [Pebble Appstore](https://apps.repebble.com/88b952f496c0410ea3f84a84).
 
+## Edit Papier in Pebble Face Studio
+
+Download the editable project and open it in Pebble Face Studio to change the time format, layout or colours. The guide includes captures from seven emulated watches. [Project, instructions and previews](face-studio/README.md)
+
 ## Try in CloudPebble
 
 Open the watch face in CloudPebble and sign in to choose an emulator. To edit or build your own copy, import the source into a CloudPebble project. [Try the Appstore release](https://cloudpebble.repebble.com/ide/run/88b952f496c0410ea3f84a84) · [Import the source](https://cloudpebble.repebble.com/ide/import/github/Norulab/pebble-papier) · [CloudPebble guide](https://developer.repebble.com/sdk/cloud/)
