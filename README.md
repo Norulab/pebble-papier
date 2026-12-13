@@ -39,3 +39,5 @@ Norulab’s watchface code is available under the [MIT License](LICENSE). The bi
 <a href="https://norulab.com/"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" alt="Norulab" width="56" height="56"></a>
 
 [Papier for Garmin](https://norulab.com/garmin-watch-faces/papier/)
+
+For a round Wear OS watch, see the [paid Papier edition and its active/always-on previews](https://norulab.com/en/watch-faces/papier-wear-os/).
