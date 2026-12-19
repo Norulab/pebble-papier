@@ -2,6 +2,8 @@
 
 Papier is a digital watchface by Norulab. It shows the time in the watch’s 12- or 24-hour format and the date below a fine rule. It updates once a minute and runs offline. [Papier in the Pebble Appstore](https://apps.repebble.com/88b952f496c0410ea3f84a84)
 
+<a href="https://norulab.com/en/watch-faces/#papier-pebble"><img src="https://norulab.com/assets/portfolio/papier-pebble.webp" width="180" alt="Papier for Pebble with digital time and date"></a>
+
 Version 1.0.0 targets Pebble Classic, Time, Time Round, 2, Time 2, 2 Duo and Round 2. All seven targets were tested in their emulators.
 
 ## Install from iPhone or Android
@@ -22,7 +24,7 @@ To build it yourself, paste `https://github.com/Norulab/pebble-papier` into **Bu
 
 ## Edit Papier in Pebble Face Studio
 
-Download the editable project and open it in Pebble Face Studio to change the time format, layout or colours. The guide includes captures from seven emulated watches. [Project, instructions and previews](face-studio/README.md)
+Download the editable project and open it in Pebble Face Studio to change the time format, layout or colours. The guide includes captures from seven emulated watches. [Project, instructions and previews](face-studio/README.md) · [Get the editable ZIP from Norulab](https://norulab.com/en/watch-faces/#papier-pebble-face-studio)
 
 ## Try in CloudPebble
 
