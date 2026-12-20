@@ -34,6 +34,17 @@ Open the watch face in CloudPebble and sign in to choose an emulator. To edit or
 
 Install Pebble SDK 4.44 and the Pebble command-line tool 5.3.0. From this directory, run `pebble build`. The output is `build/papier.pbw`. To try the watchface on the Pebble Time emulator, run `pebble install --emulator basalt`. [Pebble SDK setup](https://developer.repebble.com/sdk/)
 
+## Centering bitmap digits in C
+
+At 9:59 the 12-hour clock needs three digits. A minute later it needs four. If you keep the same starting point, the time jumps to the right. Follow [draw_time in papier.c](src/c/papier.c) with the [glyph masks](src/c/headline.h) open alongside it.
+
+1. **Format first.** Reserve six bytes for five characters and the terminator. In 12-hour mode skip the first zero of `09:59` by advancing the pointer one byte. Keep both hour digits in 24-hour mode.
+2. **Measure the cells.** Each digit occupies 27 columns, the colon occupies 12, and each gap takes two. Count only the gaps between characters. For `9:59` the width is `3 × 27 + 12 + 3 × 2 = 99`. For `10:00` it is `4 × 27 + 12 + 4 × 2 = 128`.
+3. **Center once.** The reference screen is 144 pixels wide. Use integer division in `left = width * (144 - total) / 288` to scale the half-margin. On a 144-pixel screen the left edge moves from 22 to 8. On a 180-pixel screen it moves from 28 to 10.
+4. **Scale the edges of each run.** In each of the 33 rows, find consecutive set bits. For a run from column 4 up to, but excluding, column 7 in the first glyph on a 180-pixel screen, the scaled edges are `4 × 180 / 144 = 5` and `7 × 180 / 144 = 8` after truncation. Draw three pixels starting at `left + 5`. For later glyphs add the accumulated cell widths and gaps to both columns before scaling.
+
+Try switching between 12-hour and 24-hour time at 09:59 in the emulator. Only the 12-hour layout should change width at 10:00. The visible ink can sit slightly off center because each digit has different blank columns. On Pebble Time, the 12-hour ink spans pixels 25–117 at 9:59 and 13–132 at 10:00, inclusive. On round screens also check the corners of each drawn rectangle against the circular boundary.
+
 ## Licences
 
 Norulab’s watchface code is available under the [MIT License](LICENSE). The bitmap digits and colon in [headline.h](src/c/headline.h) come from the DejaVu typeface. Their original [Bitstream Vera licence and notices](licence-chiffres.txt) accompany the glyphs. The build uses the default Pebble SDK project rules in `wscript`.
