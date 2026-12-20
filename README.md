@@ -40,6 +40,15 @@ Norulab’s watchface code is available under the [MIT License](LICENSE). The bi
 
 <a href="https://norulab.com/"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" alt="Norulab" width="56" height="56"></a>
 
-[Papier for Garmin](https://norulab.com/garmin-watch-faces/papier/)
+## Papier on other watches
 
-For a round Wear OS watch, see the [paid Papier edition and its active/always-on previews](https://norulab.com/en/watch-faces/papier-wear-os/).
+These paid editions install directly from their stores.
+
+[<img src="https://norulab.com/garmin-watch-faces/assets/papier-montres.webp" width="320" alt="Papier on round and rectangular Garmin watches">](https://norulab.com/garmin-watch-faces/papier/)
+[<img src="https://norulab.com/assets/portfolio/papier-wear-active.webp" width="145" alt="Wear OS with the cream dial and date">](https://norulab.com/en/watch-faces/papier-wear-os/)
+[<img src="https://norulab.com/assets/portfolio/papier-wear-ambient.webp" width="145" alt="Wear OS in always-on mode with only the time and rule">](https://norulab.com/en/watch-faces/papier-wear-os/)
+
+- [Papier for Garmin](https://norulab.com/garmin-watch-faces/papier/) · Compare round and rectangular layouts and check compatibility on Connect IQ.
+- [Papier for Wear OS](https://norulab.com/en/watch-faces/papier-wear-os/) · Try four colour palettes and switch between active and always-on views.
+
+[Ask Norulab about a custom watch face for your device](https://norulab.com/en/watch-faces/#watch-face-licensing)
