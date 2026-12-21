@@ -43,7 +43,7 @@ At 9:59 the 12-hour clock needs three digits. A minute later it needs four. If y
 3. **Center once.** The reference screen is 144 pixels wide. Use integer division in `left = width * (144 - total) / 288` to scale the half-margin. On a 144-pixel screen the left edge moves from 22 to 8. On a 180-pixel screen it moves from 28 to 10.
 4. **Scale the edges of each run.** In each of the 33 rows, find consecutive set bits. For a run from column 4 up to, but excluding, column 7 in the first glyph on a 180-pixel screen, the scaled edges are `4 × 180 / 144 = 5` and `7 × 180 / 144 = 8` after truncation. Draw three pixels starting at `left + 5`. For later glyphs add the accumulated cell widths and gaps to both columns before scaling.
 
-Try switching between 12-hour and 24-hour time at 09:59 in the emulator. Only the 12-hour layout should change width at 10:00. The visible ink can sit slightly off center because each digit has different blank columns. On Pebble Time, the 12-hour ink spans pixels 25–117 at 9:59 and 13–132 at 10:00, inclusive. On round screens also check the corners of each drawn rectangle against the circular boundary.
+[Open Norulab’s Pebble emulator guide](https://norulab.com/en/watch-faces/#papier-essai-pebble) for the preview file and setup steps. Try switching between 12-hour and 24-hour time at 09:59 in the emulator. Only the 12-hour layout should change width at 10:00. The visible ink can sit slightly off center because each digit has different blank columns. On Pebble Time, the 12-hour ink spans pixels 25–117 at 9:59 and 13–132 at 10:00, inclusive. On round screens also check the corners of each drawn rectangle against the circular boundary.
 
 ## Licences
 
