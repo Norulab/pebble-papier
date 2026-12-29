@@ -6,6 +6,8 @@ Papier is a digital watchface by Norulab. It shows the time in the watch’s 12-
 
 Version 1.0.0 targets Pebble Classic, Time, Time Round, 2, Time 2, 2 Duo and Round 2. All seven targets were tested in their emulators.
 
+Looking for another design? [Browse the 15 Pebble faces](https://norulab.com/en/watch-faces/#atelier-pebble) or [download the individual PBW files](https://github.com/Norulab/pebble-collection/releases/tag/v1.0.0). Each installs separately from Papier.
+
 ## Install from iPhone or Android
 
 On your phone, open the guide and tap **Add the Norulab source**. Confirm in the Pebble app, open **Norulab** under watchfaces, then select **Papier by Norulab**. The download is the same version 1.0.0 available in the Pebble Appstore. [Add the Norulab catalog](https://norulab.com/en/watch-faces/#papier-source-pebble)
