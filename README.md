@@ -8,6 +8,12 @@ Version 1.0.0 targets Pebble Classic, Time, Time Round, 2, Time 2, 2 Duo and Rou
 
 Looking for another design? [Browse the 15 Pebble faces](https://norulab.com/en/watch-faces/#atelier-pebble) or [download the individual PBW files](https://github.com/Norulab/pebble-collection/releases/tag/v1.0.0). Each installs separately from Papier.
 
+### microPebble on Android
+
+On Android 11 or later, download [papier.pbw](https://github.com/Norulab/pebble-papier/releases/download/v1.0.0/papier.pbw). In microPebble 1.10.0, open **Watchapps → + → Install from PBW** and select it from Downloads. Physical transfer remains unverified.
+
+[English](https://norulab.com/en/watch-faces/#papier-micropebble) · [Français](https://norulab.com/fr/cadrans/#papier-micropebble) · [Español](https://norulab.com/es/esferas/#papier-micropebble) · [Català](https://norulab.com/ca/esferes/#papier-micropebble)
+
 ## Install from iPhone or Android
 
 On your phone, open the guide and tap **Add the Norulab source**. Confirm in the Pebble app, open **Norulab** under watchfaces, then select **Papier by Norulab**. The download is the same version 1.0.0 available in the Pebble Appstore. [Add the Norulab catalog](https://norulab.com/en/watch-faces/#papier-source-pebble)
